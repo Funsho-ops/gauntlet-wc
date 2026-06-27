@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "Space Mono", monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Wallet adapter UI overrides */
+.wallet-adapter-button {
+  background-color: #b9ff4b !important;
+  color: #0a0f0a !important;
+  font-family: var(--font-display) !important;
+  font-weight: 700 !important;
+  border-radius: 8px !important;
+}
+
+.wallet-adapter-modal-wrapper {
+  background-color: #111811 !important;
+}
+
+/* Countdown ring animation */
+@keyframes countdown-ring {
+  from { stroke-dashoffset: 0; }
+  to { stroke-dashoffset: 283; }
+}
+
+.countdown-ring {
+  animation: countdown-ring linear forwards;
+}
+
+/* Streak pulse */
+@keyframes streak-pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.08); }
+}
+
+.streak-pulse {
+  animation: streak-pulse 0.4s ease-in-out;
+}
